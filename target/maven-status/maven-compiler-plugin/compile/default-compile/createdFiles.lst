@@ -1,0 +1,3 @@
+com\demo\SpeechApiApplication.class
+com\demo\controller\AudioController.class
+com\demo\service\SpeechService.class
